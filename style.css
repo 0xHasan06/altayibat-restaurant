@@ -1,0 +1,71 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Cairo', sans-serif; background: #fcf8f2; color: #222; line-height: 1.6; }
+img { max-width: 100%; height: auto; display: block; }
+input, textarea, button { font-family: inherit; }
+:focus-visible { outline: 3px solid #ffb300; outline-offset: 2px; }
+
+/* الرأس والقائمة */
+header { background: #c62828; color: #fff; display: flex; justify-content: space-between; align-items: center; padding: 15px 5%; position: sticky; top: 0; z-index: 100; }
+.logo { font-size: 1.5rem; font-weight: 700; }
+nav ul { list-style: none; display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; }
+nav a { color: #fff; text-decoration: none; font-weight: 600; padding: 8px 14px; border-radius: 5px; transition: .3s; }
+nav a:hover, nav a.active { background: #ffb300; color: #222; }
+
+/* قسم الترحيب والأزرار */
+.hero { background: linear-gradient(rgba(0,0,0,.4), rgba(0,0,0,.4)), url('../images/hero.jpg') center/cover no-repeat; color: #fff; text-align: center; padding: 80px 20px; }
+.hero h1 { font-size: 2.3rem; margin-bottom: 12px; }
+.hero p { font-size: 1.1rem; max-width: 650px; margin: 0 auto 22px; }
+.btn, .btn-submit { display: inline-block; background: #ffb300; color: #222; padding: 12px 26px; font-weight: 700; text-decoration: none; border: none; border-radius: 5px; cursor: pointer; }
+.btn:hover { background: #ffa000; }
+.btn-submit { width: 100%; background: #c62828; color: #fff; font-size: 1.05rem; }
+.btn-submit:hover { background: #a31d1d; }
+
+/* تخطيط الأقسام والعناوين والصناديق */
+.highlights, .menu-section, .about-section, .contact-section { max-width: 1200px; margin-inline: auto; padding: 40px 5%; }
+.highlights, .menu-section h1, .about-section h1, .contact-section h1, .subtitle, .direct-call { text-align: center; }
+h1, h2, .card h3, .about-text h3 { color: #c62828; }
+.hero h1 { color: #fff; }
+.card, .direct-call, .contact-form, .contact-info { background: #fff; border-radius: 8px; box-shadow: 0 3px 10px rgba(0,0,0,.08); padding: 20px; }
+
+/* البطاقات والشبكة */
+.cards-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 25px; margin-top: 25px; }
+.card { padding: 0 0 15px; overflow: hidden; }
+.card img { width: 100%; height: 200px; object-fit: cover; margin-bottom: 12px; }
+.card p { padding: 0 15px; color: #555; font-size: .95rem; }
+
+/* المنيو ومن نحن وتواصل معنا */
+.menu-category, .about-content, .subtitle { margin-bottom: 35px; }
+.menu-category h2 { border-inline-start: 4px solid #ffb300; padding-inline-start: 10px; margin-bottom: 15px; }
+.direct-call { margin-top: 30px; }
+.direct-call p { font-weight: 600; margin: 10px 0 15px; }
+.about-content, .contact-container { display: flex; gap: 30px; align-items: flex-start; }
+.about-text, .about-image, .contact-info { flex: 1; }
+.contact-form { flex: 1.5; }
+.about-text ul { padding-inline-start: 20px; margin-top: 8px; }
+.about-image img { border-radius: 8px; }
+
+/* الجداول والنماذج */
+.table-wrapper { overflow-x: auto; }
+table { width: 100%; min-width: 500px; border-collapse: collapse; background: #fff; margin-top: 10px; }
+th, td { padding: 12px; text-align: start; border: 1px solid #ddd; }
+th { background: #c62828; color: #fff; }
+.form-group, .info-box { margin-bottom: 16px; }
+.form-group label { display: block; font-weight: 600; margin-bottom: 6px; }
+.form-group input, .form-group textarea { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px; font-size: 1rem; }
+.info-box a { color: #222; text-decoration: none; font-weight: 600; }
+.form-feedback { margin-top: 12px; font-weight: 700; text-align: center; }
+.form-feedback.success { color: #2e7d32; }
+.form-feedback.error { color: #c62828; }
+
+/* التذييل */
+footer { background: #222; color: #fff; text-align: center; padding: 18px; margin-top: 40px; }
+.footer-phone { color: #ffb300; text-decoration: none; font-weight: 700; }
+.footer-phone:hover { text-decoration: underline; }
+
+/* التجاوب مع الهواتف */
+@media (max-width: 768px) {
+    header, .about-content, .contact-container { flex-direction: column; gap: 15px; }
+    .about-image { order: -1; }
+    .hero { padding: 60px 15px; }
+    .hero h1 { font-size: 1.7rem; }
+}
