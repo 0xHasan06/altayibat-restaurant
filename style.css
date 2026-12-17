@@ -64,8 +64,12 @@ footer { background: #222; color: #fff; text-align: center; padding: 18px; margi
 
 /* التجاوب مع الهواتف */
 @media (max-width: 768px) {
-    header, .about-content, .contact-container { flex-direction: column; gap: 15px; }
+    header{position:static;flex-direction: column; gap: 8px;padding:10px 3%; }
+    nav ul{ gap:4px; }
+    nav a{font-size: 0.5rem; padding: 5px 8px; }
+    .contact-form, .contact-info, .about-text, .about-image {width:100%; }
+    .about-content, .contact-container { flex-direction: column; align-items:stretch; }
     .about-image { order: -1; }
-    .hero { padding: 60px 15px; }
-    .hero h1 { font-size: 1.7rem; }
+    .hero { padding: 50px 15px; }
+    .hero h1 { font-size: 1.6rem; }
 }
